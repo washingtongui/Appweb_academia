@@ -1,0 +1,218 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --primary: #8b5cf6;
+    --secondary: #10b981;
+    --danger: #ef4444;
+    --text: #f8fafc;
+    --text-dim: #94a3b8;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.hidden {
+    display: none;
+}
+
+header {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.btn-semanal {
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.btn-semanal:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    border-left: 6px solid #334155;
+    position: relative;
+}
+
+.card.hoje {
+    border: 2px solid var(--primary);
+    border-left: 6px solid var(--primary);
+}
+
+.selo-hoje {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--primary);
+    color: white;
+    font-size: 0.6rem;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.nav-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.btn-reset {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+    border: 1px solid var(--danger);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.obs-box {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--primary);
+}
+
+.obs-box textarea {
+    width: 100%;
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    height: 60px;
+    font-family: inherit;
+}
+
+.item-exercicio {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #334155;
+}
+
+.item-exercicio.check-done {
+    border-color: var(--secondary);
+}
+
+.flex-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-clicavel {
+    flex: 1;
+    cursor: pointer;
+}
+
+.series-container {
+    display: none;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #334155;
+}
+
+.item-exercicio.expandido .series-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bolinhas {
+    display: flex;
+    gap: 8px;
+}
+
+.bola {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.bola.check {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.check-btn {
+    min-width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #475569;
+    background: transparent;
+    color: white;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+.check-done .check-btn {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    opacity: 1;
+}
+
+.check-domingo {
+    pointer-events: auto !important;
+    opacity: 1 !important;
+}
+
+.btn-voltar {
+    background: transparent;
+    border: none;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-finalizar {
+    width: 100%;
+    padding: 15px;
+    background: var(--secondary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washington | Treino Elite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="tela-inicial">
+            <header>
+                <h1>Meus Treinos</h1>
+                <p id="data-atual" style="color: var(--primary); font-weight: bold; margin-bottom: 10px;"></p>
+                <button onclick="gerarPDFSemanal()" class="btn-semanal">📄 Gerar Relatório Semanal</button>
+            </header>
+            <main id="lista-dias"></main>
+        </div>
+
+        <div id="tela-detalhes" class="hidden">
+            <header class="header-detalhes">
+                <div class="nav-topo">
+                    <button onclick="voltar()" class="btn-voltar">← Voltar</button>
+                    <button onclick="confirmarReset()" class="btn-reset">Limpar Dia ↻</button>
+                </div>
+                <h2 id="titulo-dia"></h2>
+            </header>
+
+            <div id="campo-obs-container" class="obs-box">
+                <label>Anotações do Treino:</label>
+                <textarea id="input-obs" placeholder="Ex: Aumentei 2kg no supino..."></textarea>
+            </div>
+
+            <main id="lista-exercicios"></main>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
